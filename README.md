@@ -9,7 +9,13 @@
 
 ---
 
-## 怎么打开
+## 在线访问
+
+**在线地址：** <https://miraichaya.github.io/kei-personal-website/>
+
+已通过 GitHub Pages 托管（仓库 `miraichaya/kei-personal-website`）。
+
+### 本地打开
 
 **直接看：** 双击 `index.html`，用 Chrome / Edge 打开即可。
 
@@ -98,6 +104,17 @@ kei/
 
 ---
 
+## AI 制作声明
+
+**本站完全由 AI 制作。**
+
+从第一人称角色文案、页面结构、视觉设计，到 HTML / CSS / 原生 JavaScript 交互、角色图片裁切、Logo 提取、预览截图与文档，均由 AI 生成与整理。
+站长只提供原始素材、提出需求，并完成 GitHub Pages 托管与发布。
+
+> This entire website was made by AI — copywriting, design, code, image processing and documentation included.
+
+---
+
 ## 同人声明与版权
 
 - 本站是**非商业同人作品**，与《蔚蓝档案》官方（NEXON Games / Yostar）无关。
@@ -110,4 +127,4 @@ kei/
 
 ---
 
-*built by Kei · last updated 2026.12.17*
+*built by Kei (AI-made) · online at <https://miraichaya.github.io/kei-personal-website/> · last updated 2026.12.17*
