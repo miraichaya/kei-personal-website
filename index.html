@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天童ケイ｜此刻，在这里的我</title>
+  <meta name="description" content="……来了啊，老师。这里是天童凯伊的个人网站。原「钥匙」，千年科学学园·特异现象搜查部的一年级生。">
+  <meta name="theme-color" content="#0b0810">
+  <meta property="og:title" content="天童ケイ｜此刻，在这里的我">
+  <meta property="og:description" content="我是天童凯伊。原「钥匙」——现在的我，是我自己选的。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/kei-portrait.png">
+  <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="128x128">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="天童凯伊 · 回到首页">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/img/kei-logo.png" width="370" height="441" alt=""></span>
+      <span class="brand-copy"><b>天童 <span>ケイ</span></b><small>TENDOU KEI / PERSONAL ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      <span class="sr-only">打开导航</span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">关于我</a>
+      <a href="#likes">喜好</a>
+      <a href="#data">战斗</a>
+      <a href="#record">记录</a>
+      <a href="#quotes">语录</a>
+      <a href="#talk">MomoTalk</a>
+      <a class="nav-cta" href="#letter">给老师的信</a>
+    </nav>
+    <p class="header-status" aria-hidden="true"><i></i> SELF: ONLINE</p>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <canvas id="starfield" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><i aria-hidden="true"></i> MILLENNIUM SCIENCE SCHOOL · 特异现象搜查部</p>
+          <h1 class="hero-title reveal" id="hero-title">
+            <span class="hero-jp" lang="ja">天童 ケイ</span>
+            <span class="hero-en" aria-hidden="true">TENDOU <span>KEI</span></span>
+          </h1>
+          <p class="hero-lead reveal">……盯着我看做什么。<br>我是<strong>天童凯伊</strong>——原「钥匙」，现在是千年科学学园的一年级生。<br>这个网站，算是我的一份「自我声明」。好好看到最后。</p>
+          <p class="hero-quote reveal"><span aria-hidden="true">「</span>此刻，在这里的我。<span aria-hidden="true">」</span><cite>— EX SKILL</cite></p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#about">看看我的档案 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#talk">有话就说</a>
+          </div>
+          <dl class="hero-meta reveal">
+            <div><dt>BIRTHDAY</dt><dd>03.25</dd></div>
+            <div><dt>HEIGHT</dt><dd>152<small>cm</small></dd></div>
+            <div><dt>CV</dt><dd>田中美海</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+          <button type="button" class="halo-touch" id="haloTouch" aria-label="凯伊的几何光环。点一下试试。">
+            <svg viewBox="0 0 300 220" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="haloGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffd0e0"/>
+                  <stop offset=".5" stop-color="#ff8fb4"/>
+                  <stop offset="1" stop-color="#ff4b80"/>
+                </linearGradient>
+              </defs>
+              <g fill="none" stroke="url(#haloGrad)" stroke-width="9" stroke-linejoin="round">
+                <rect x="64" y="95" width="112" height="100" rx="4"/>
+                <rect x="140" y="34" width="132" height="112" rx="4"/>
+                <rect x="84" y="20" width="34" height="48" rx="3"/>
+                <rect x="190" y="120" width="68" height="48" rx="3"/>
+              </g>
+            </svg>
+          </button>
+          <figure class="student-id" data-tilt>
+            <div class="student-id-top"><span>STUDENT FILE</span><span>NO. 001</span></div>
+            <div class="student-id-photo">
+              <img src="assets/img/kei-portrait.png" width="540" height="669" alt="天童凯伊的学生档案头像：白色的长发、红色的眼睛，头顶是粉色的几何光环。">
+            </div>
+            <figcaption class="student-id-info">
+              <span class="id-name" lang="ja">天童 ケイ</span>
+              <span class="id-romaji">TENDOU KEI</span>
+              <span class="id-role">FORMER KEY / SELF-APPOINTED</span>
+            </figcaption>
+            <div class="student-id-code" aria-hidden="true"></div>
+          </figure>
+          <span class="hero-sticker sticker-1" aria-hidden="true">KEY → KEI</span>
+          <span class="hero-sticker sticker-2" aria-hidden="true">「不许说可爱」</span>
+          <p class="hero-statusline" aria-hidden="true">SECTOR M / SELF · BUILD 2026.12</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="向下滚动，阅读关于我的介绍"><span>SCROLL</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>天童ケイ</span><i>✦</i><span>KEY → KEI</span><i>✦</i><span>此刻，在这里的我</span><i>✦</i><span>MILLENNIUM SCIENCE SCHOOL</span><i>✦</i><span>光よ——————！！！！</span><i>✦</i><span>TENDOU KEI / PERSONAL ARCHIVE</span><i>✦</i>
+        <span>天童ケイ</span><i>✦</i><span>KEY → KEI</span><i>✦</i><span>此刻，在这里的我</span><i>✦</i><span>MILLENNIUM SCIENCE SCHOOL</span><i>✦</i><span>光よ——————！！！！</span><i>✦</i><span>TENDOU KEI / PERSONAL ARCHIVE</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>01</span> / ABOUT ME</p>
+          <h2 class="section-title" id="about-title">初次见面，<em>老师。</em></h2>
+          <p class="section-lead">……不用那么紧张。这只是我的自我介绍。</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="about-intro reveal">我是<strong>天童凯伊</strong>。<br>「凯伊」是桃井把「Key」念错后叫出来的名字；「天童」是爱丽丝给我的姓。</p>
+            <p class="reveal">很久以前，我被称为「钥匙」——为了引导「无名诸神的王女」而存在的AI。那时候的我以为，那就是我的全部。</p>
+            <p class="reveal">后来，我输给了爱丽丝的光之剑；又在最终章里，替她接下了那份会让人消失的反噬。我以为，一切就到此为止了。</p>
+            <p class="reveal">结果，只留下了 2KB 的 <code>Kei.sav</code>。莉音重启了我，给了我这具身体。……至于那台 AMAS 的审美，我就不评价了。</p>
+            <p class="reveal">现在，我在千年科学学园读一年级，正式所属是特异现象搜查部。大多数时候还是泡在游戏开发部——别误会，我只是看着她们，免得爱丽丝被带坏。</p>
+            <p class="reveal">我不擅长说漂亮话。但既然你都看到这里了，我就说清楚一点：<strong>现在的我，是我自己选的。</strong></p>
+            <p class="about-pull reveal"><span aria-hidden="true">「</span>我会一直在这里。<br>……别让我重复第二遍。<span aria-hidden="true">」</span></p>
+            <ul class="about-tags reveal" aria-label="关键词">
+              <li>#原·钥匙</li>
+              <li>#天童家</li>
+              <li>#特异现象搜查部</li>
+              <li>#游戏开发部常驻</li>
+              <li>#Luminous Nova</li>
+            </ul>
+          </div>
+
+          <aside class="dossier reveal" aria-label="学生档案">
+            <div class="dossier-head">
+              <span>STUDENT RECORD</span>
+              <span>千年科学学园</span>
+            </div>
+            <dl class="dossier-list">
+              <div><dt>NAME</dt><dd lang="ja">天童 ケイ<small>TENDOU KEI</small></dd></div>
+              <div><dt>FORMER</dt><dd>Key<small>「钥匙」</small></dd></div>
+              <div><dt>SCHOOL</dt><dd>千年科学学园</dd></div>
+              <div><dt>CLUB</dt><dd>特异现象搜查部<small>常驻：游戏开发部</small></dd></div>
+              <div><dt>GRADE</dt><dd>高中一年级</dd></div>
+              <div><dt>AGE</dt><dd>？？<small>本人曰：不关你的事</small></dd></div>
+              <div><dt>BIRTHDAY</dt><dd>3月25日<small>白羊座</small></dd></div>
+              <div><dt>HEIGHT</dt><dd>152cm</dd></div>
+              <div><dt>CV</dt><dd>田中美海</dd></div>
+              <div><dt>WEAPON</dt><dd>Luminous Nova<small>RG / 固有武器</small></dd></div>
+            </dl>
+            <p class="dossier-note">「身高 152cm。……有什么意见吗。」</p>
+            <p class="dossier-credit">STUDENT FILE ILLUSTRATION：GULIM（公式）<br>IMAGE SOURCE：SHA-LE CALENDAR</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== LIKES ============================== -->
+    <section class="section section-alt" id="likes" aria-labelledby="likes-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>02</span> / WHAT I LIKE</p>
+          <h2 class="section-title" id="likes-title">喜欢的东西？<em>……才不告诉你。</em></h2>
+          <p class="section-lead">……不过，既然你问了。就稍微列一下。别多想。</p>
+        </header>
+
+        <div class="like-grid">
+          <article class="like-card like-wide reveal">
+            <p class="like-kicker">01 / MOST IMPORTANT</p>
+            <h3>爱丽丝</h3>
+            <p>她是我的王女，也是我的家人。给她梳头发、看着她别被带坏，是我自己的决定。……「天童」这个姓，也是她给我的。</p>
+            <span class="like-tag">#家人</span>
+            <span class="like-watermark" aria-hidden="true">ALICE</span>
+          </article>
+
+          <article class="like-card reveal">
+            <p class="like-kicker">02 / FASHION</p>
+            <h3>打扮与饰品</h3>
+            <p>衣服、首饰、配件——都是我表达自己的方式。好看的东西，本来就值得喜欢。</p>
+            <span class="like-tag">#おしゃれ</span>
+          </article>
+
+          <article class="like-card reveal">
+            <p class="like-kicker">03 / GAMES?</p>
+            <h3>游戏 <small>（本人否认）</small></h3>
+            <p>……我不玩游戏。只是偶尔在旁边看，看得久了一点而已。真的。别用那种眼神看我。</p>
+            <span class="like-tag">#否认中</span>
+          </article>
+
+          <article class="like-card reveal">
+            <p class="like-kicker">04 / CLEANING</p>
+            <h3>打扫与照顾人</h3>
+            <p>看不惯乱糟糟的地方。夏莱、游戏开发部……最后总是我在收拾。哼。你们至少学会自己整理吧。</p>
+            <span class="like-tag">#看不下去</span>
+          </article>
+
+          <article class="like-card reveal">
+            <p class="like-kicker">05 / TEA &amp; SWEETS</p>
+            <h3>茶与甜点</h3>
+            <p>准备茶点、补充糖分，是维持正常运转所必需的。……和老师一起吃的话，效率会更高一点。</p>
+            <span class="like-tag">#补充电解质</span>
+          </article>
+
+          <article class="like-card reveal">
+            <p class="like-kicker">06 / QUIET MORNINGS</p>
+            <h3>安静的早晨</h3>
+            <p>早起、整理房间、确认今天的安排。……很普通，但我不讨厌这样的时间。</p>
+            <span class="like-tag">#早睡早起</span>
+          </article>
+        </div>
+
+        <div class="pref-lists">
+          <div class="pref-list reveal">
+            <h3><small>DISLIKE</small> 不擅长应付的</h3>
+            <ul class="dislike-list">
+              <li><b>被说「可爱」</b><span>……换个词。别的什么都行。</span></li>
+              <li><b>被当成小孩子</b><span>身高的数据只是数据。</span></li>
+              <li><b>乱糟糟的房间</b><span>看到了就不能不管。</span></li>
+              <li><b>被安排好的命运</b><span>我不会再照着谁的剧本走了。</span></li>
+              <li><b>认输</b><span>我会抵抗到底。</span></li>
+            </ul>
+          </div>
+          <div class="pref-list reveal">
+            <h3><small>HABITS</small> 我的习惯</h3>
+            <ol class="habit-list">
+              <li><b>早睡早起</b><span>……这句话对大人也一样适用。熬夜的人，我会盯着。</span></li>
+              <li><b>先确认日程</b><span>把明天要做的事排好，才睡得着。</span></li>
+              <li><b>顺手整理</b><span>看到乱的地方，会忍不住动手收拾。</span></li>
+              <li><b>被夸就卡壳</b><span>……回答会慢半拍。别盯着我看。</span></li>
+              <li><b>「功能性」的借口</b><span>关心人的时候，总想先找个合理的理由。</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COMBAT DATA ============================== -->
+    <section class="section" id="data" aria-labelledby="data-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>03</span> / COMBAT DATA</p>
+          <h2 class="section-title" id="data-title">站到我<em>身后。</em></h2>
+          <p class="section-lead">我的战斗方式？是辅助。让身边的人变得更强——然后，把找麻烦的家伙好好说教一顿。</p>
+        </header>
+
+        <div class="combat-grid">
+          <article class="weapon-card reveal">
+            <p class="kicker">UNIQUE WEAPON / RG</p>
+            <h3 class="weapon-name">LUMINOUS <span>NOVA</span></h3>
+            <p class="weapon-jp" lang="ja">ルミナス・ノヴァ</p>
+            <p>我的固有武器。名字的意思是「光辉新星」。……怎么样，不错吧。</p>
+            <div class="weapon-tags"><span>RG</span><span>固有武器</span><span>射程 850</span></div>
+            <div class="weapon-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+          </article>
+
+          <article class="stats-card reveal">
+            <p class="kicker">BASE STATUS — ★5 / Lv.90</p>
+            <dl class="stat-grid">
+              <div><dt>HP</dt><dd>18,657</dd></div>
+              <div><dt>ATK</dt><dd>5,144</dd></div>
+              <div><dt>DEF</dt><dd>380</dd></div>
+              <div><dt>HEAL</dt><dd>4,572</dd></div>
+            </dl>
+            <div class="terrain">
+              <div class="terrain-item"><span>市街地</span><b data-rank="S">S</b></div>
+              <div class="terrain-item"><span>屋内</span><b data-rank="A">A</b></div>
+              <div class="terrain-item"><span>屋外</span><b data-rank="D">D</b></div>
+            </div>
+            <p class="stats-note">★5・Lv.90・无羁绊加成时的基础数值。地形适性：市街地 S / 室内 A / 野外 D。<br>装备：网球头带 · 防水电子表 · 粉红色休闲鞋。</p>
+          </article>
+        </div>
+
+        <div class="role-strip reveal" aria-label="职介信息">
+          <span><small>ROLE</small>STRIKER</span>
+          <span><small>CLASS</small>辅助</span>
+          <span><small>ATTACK</small>神秘</span>
+          <span><small>DEFENSE</small>复合装甲</span>
+          <span><small>POSITION</small>BACK</span>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card skill-ex reveal">
+            <div class="skill-top"><span class="skill-kind">EX SKILL</span><span class="skill-cost">COST 2</span></div>
+            <h3>此刻，在这里的我</h3>
+            <p class="skill-jp" lang="ja">ここにいる私</p>
+            <p>设置增幅装置，使圆形范围内的队友攻击力 +51%、神秘特效 +83.8%，持续 25 秒（在范围内时效果持续）。</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-kind">NORMAL SKILL</span></div>
+            <h3>是想惹我生气吗！？</h3>
+            <p class="skill-jp" lang="ja">怒らせましたね！？</p>
+            <p>增幅装置结束时，对一名敌人造成攻击力 281% 的伤害，并追加增幅装置累积量的 100% 伤害。</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-kind">PASSIVE SKILL</span></div>
+            <h3>我会抵抗到底！</h3>
+            <p class="skill-jp" lang="ja">私は抗い続けます！</p>
+            <p>暴击伤害率 +26.6%。……没错。不管是什么，我都会抵抗到底。</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top"><span class="skill-kind">SUB SKILL</span></div>
+            <h3>并肩前行的伙伴</h3>
+            <p class="skill-jp" lang="ja">共に歩む仲間</p>
+            <p>增幅装置启动时，范围内队友暴击值 +22.3%（25 秒）；结束时累积队友所造成伤害的 10%，转化为下一击的力量。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RECORD ============================== -->
+    <section class="section section-alt" id="record" aria-labelledby="record-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>04</span> / RECORD</p>
+          <h2 class="section-title" id="record-title">关于我的<em>记录。</em></h2>
+          <p class="section-lead">……别把我写成什么奇怪的故事。只是，把发生过的事记下来而已。</p>
+        </header>
+
+        <p class="spoiler-note reveal"><b>!</b> 包含《蔚蓝档案》主线 Vol.2 / 最终章 / Vol.EX 的剧情。……还没看完的话，就先别往下翻。</p>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>01</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">PROLOGUE <span>— 最初</span></p>
+              <h3>给王女的「钥匙」</h3>
+              <p>在 AL-1S 里醒来的时候，我只有一个身份——「钥匙」。把「无名诸神的王女」引导到该去的地方，那就是我存在的全部理由。……那时候的我，是这么相信的。</p>
+              <p class="timeline-tags">#无名祭司 #AL-1S #王女</p>
+            </div>
+            <figure class="timeline-art timeline-art-round">
+              <img src="assets/img/kei-prototype.png" width="1596" height="1572" loading="lazy" alt="十字神名缺陷素体形态的凯伊：白发红瞳、身穿白色服装的少女。">
+              <figcaption>十字神名缺陷素体形态</figcaption>
+            </figure>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>02</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">VOL.2 <span>— 埃利都</span></p>
+              <h3>第一次，输给了光</h3>
+              <p>我接管了爱丽丝的身体，把埃利都变成方舟的燃料，唤来了 Divi:Sion。然后，在爱丽丝的心象世界里，被她的光之剑斩断。——那是我第一次输。也是第一次开始怀疑，什么叫「使命」。</p>
+              <p class="timeline-tags">#埃利都 #Divi:Sion #光之剑</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>03</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">FINAL <span>— 最终章</span></p>
+              <h3>替她接下反噬</h3>
+              <p>爱丽丝使用了「生命守护者」。那份反噬，本来会压垮她。……所以，我接下了。就以这种谁也不会注意到的方式消失，也没关系。我是这么想的。</p>
+              <p class="timeline-tags">#生命守护者 #反噬 #2KB</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>04</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">VOL.EX <span>— 2KB</span></p>
+              <h3>被留下来的我</h3>
+              <p>可是，有人把我留了下来。只有 2KB 的 <code>Kei.sav</code>，被莉音重新启动，装进了 AMAS 的机体里。——那副设计真的……算了，不提了。最后，我还是在大家的注视下，接受了这具身体。</p>
+              <p class="timeline-tags">#Kei.sav #AMAS #莉音</p>
+            </div>
+            <figure class="timeline-art timeline-art-square">
+              <img src="assets/img/kei-amas.png" width="2060" height="2060" loading="lazy" alt="AMAS 机体形态：带蓝色屏幕脸的白色机器人，头顶有粉色几何光环。">
+              <figcaption>AMAS 机体形态</figcaption>
+            </figure>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>05</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">VOL.EX FINALE <span>— 光</span></p>
+              <h3>此刻，在这里的我</h3>
+              <p>为了证明人类的可能性，也为了证明我自己的可能性，我和十字神名单挑。越过了所有的防线，我喊出那句话——「光よ——————！！！！」然后，结束了。</p>
+              <p class="timeline-tags">#十字神名 #无名诸神 #光</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"><span>06</span></div>
+            <div class="timeline-body">
+              <p class="timeline-kicker">NOW <span>— 天童ケイ</span></p>
+              <h3>我的名字</h3>
+              <p>爱丽丝把她的姓给了我。「因为凯伊是家人，所以家人要用一样的姓。」——天童凯伊。这就是我的名字。现在，我在特异现象搜查部，也在游戏开发部里被一群人围着转。……大概，会一直这样下去吧。</p>
+              <p class="timeline-tags">#天童 #家人 #现在</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== QUOTES ============================== -->
+    <section class="section quotes-section" id="quotes" aria-labelledby="quotes-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-index"><span>05</span> / WORDS</p>
+          <h2 class="section-title" id="quotes-title">我说过的<em>话。</em></h2>
+          <p class="section-lead">……自己再看一遍，还是觉得有点难为情。不许笑。</p>
+        </header>
+
+        <div class="quote-terminal reveal">
+          <div class="quote-terminal-bar">
+            <span><i class="terminal-dot" aria-hidden="true"></i> VOICE LOG <span class="dim">/</span> 天童ケイ</span>
+            <span class="quote-count"><b id="quoteIndex">01</b> / <span id="quoteTotal">12</span></span>
+          </div>
+
+          <blockquote class="quote-body" id="quoteBody" aria-live="polite">
+            <p class="quote-jp" id="quoteJp" lang="ja">こんにちは、ケイです。何をそんなに慌てているんですか……？はぁ……これから、先生のことを見守らせていただきますね。</p>
+            <p class="quote-zh" id="quoteZh">你好，我是凯伊。……这么慌张做什么？唉……从今往后，就由我来看顾老师了。</p>
+            <cite id="quoteSrc">— 获得学生</cite>
+          </blockquote>
+
+          <div class="quote-controls">
+            <button class="quote-btn" type="button" id="quotePrev" aria-label="上一句">←</button>
+            <div class="quote-dots" id="quoteDots" role="group" aria-label="选择语录"></div>
+            <button class="quote-btn" type="button" id="quoteNext" aria-label="下一句">→</button>
+          </div>
+          <p class="quote-note">语音记录 / 台词为站内中文译文，部分为节选。原文与译文以游戏内为准。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== MOMOTALK ============================== -->
+    <section class="section section-alt" id="talk" aria-labelledby="talk-title">
+      <div class="container">
+        <div class="talk-layout">
+          <header class="section-head reveal">
+            <p class="section-index"><span>06</span> / MOMOTALK</p>
+            <h2 class="section-title" id="talk-title">有话，就<em>直说。</em></h2>
+            <p class="section-lead">……不是说了吗。我在听。<br>想说什么就说——说清楚点。</p>
+            <ul class="talk-hints reveal">
+              <li><span>01</span>试着夸我一句。……后果自负。</li>
+              <li><span>02</span>问我关于游戏的事。我不会承认的。</li>
+              <li><span>03</span>说点别的也可以。我大概能回你。</li>
+            </ul>
+          </header>
+
+          <div class="momtalk reveal">
+            <div class="momtalk-bar">
+              <span class="momtalk-avatar"><img src="assets/img/kei-portrait.png" width="540" height="669" alt="" loading="lazy"></span>
+              <span class="momtalk-id"><b>天童 ケイ</b><small><i aria-hidden="true"></i> ONLINE — 正在看着你</small></span>
+              <span class="momtalk-mark" aria-hidden="true">MT</span>
+            </div>
+            <div class="chat-log" id="chatLog" role="log" aria-live="polite" aria-label="与天童凯伊的对话">
+              <div class="msg msg-bot">……来了啊，老师。找我有事？</div>
+              <div class="msg msg-bot">有话就说。我听着。……茶在那里，自己倒。</div>
+            </div>
+            <div class="chat-chips" aria-label="快捷回复">
+              <button type="button" class="chat-chip" data-say="凯伊，你好可爱。">凯伊，你好可爱。</button>
+              <button type="button" class="chat-chip" data-say="要一起来玩游戏吗？">要一起来玩游戏吗？</button>
+              <button type="button" class="chat-chip" data-say="今天也辛苦了，凯伊。">今天也辛苦了，凯伊。</button>
+              <button type="button" class="chat-chip" data-say="你和爱丽丝是什么关系？">你和爱丽丝是什么关系？</button>
+              <button type="button" class="chat-chip" data-say="你以后还会消失吗？">你以后还会消失吗？</button>
+            </div>
+            <form class="chat-form" id="chatForm" autocomplete="off">
+              <label class="sr-only" for="chatInput">对凯伊说点什么</label>
+              <input id="chatInput" name="message" type="text" placeholder="对凯伊说点什么……" maxlength="200">
+              <button class="chat-send" type="submit">发送 <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="chat-note">※ 本地小对话：不联网，也不会上传或保存你说的话。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== LETTER ============================== -->
+    <section class="section" id="letter" aria-labelledby="letter-title">
+      <div class="container">
+        <div class="letter-layout">
+          <header class="section-head reveal">
+            <p class="section-index"><span>07</span> / ONE LAST THING</p>
+            <h2 class="section-title" id="letter-title">给<em>老师</em>的信。</h2>
+            <p class="section-lead">……别误会。写这封信，只是想把该说的话整理好。<br>把想法放着不管，会像乱掉的桌面一样让人在意。</p>
+          </header>
+
+          <article class="letter-paper reveal" aria-label="天童凯伊写给老师的信">
+            <div class="letter-watermark" aria-hidden="true">KEI</div>
+            <p class="letter-to">老师：</p>
+            <p>把「使命」当作存在全部的时期，已经过去了。</p>
+            <p>现在的我，有自己的名字、自己的姓氏、自己选择的社团、想要照顾的人——还有会让我忍不住多说几句的家伙。</p>
+            <p>这些，都是我自己选的。</p>
+            <p>所以，如果你也累了，就来找我。茶我会泡好，桌子我也会收拾。你只要坐下来就好。……其余的事，交给我。</p>
+            <p class="letter-strong">我会一直在这里。</p>
+            <p class="letter-sign">——<span lang="ja">天童 ケイ</span><small>TENDOU KEI</small></p>
+            <div class="letter-seal" aria-hidden="true"><span>KEI</span><small>03 · 25</small></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo" aria-hidden="true"><img src="assets/img/kei-logo.png" width="370" height="441" alt=""></span>
+          <div><b>天童 ケイ</b><small>「此刻，在这里的我。」</small></div>
+        </div>
+        <nav class="footer-nav" aria-label="页脚导航">
+          <a href="#about">关于我</a>
+          <a href="#likes">喜好</a>
+          <a href="#data">战斗</a>
+          <a href="#record">记录</a>
+          <a href="#quotes">语录</a>
+          <a href="#talk">MomoTalk</a>
+          <a href="#home">回到这里</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>同人个人网站 · 与《蔚蓝档案》官方无关。角色与相关设定版权归 © NEXON Games / Yostar 所有。</p>
+        <p class="footer-sources">资料参考：
+          <a href="https://bluearchive.wiki/wiki/Kei" target="_blank" rel="noopener noreferrer">Blue Archive Wiki</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://zh.moegirl.org.cn/%E5%A4%A9%E7%AB%A5%E6%9F%AF%E4%BC%8A" target="_blank" rel="noopener noreferrer">萌娘百科</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://schalecalendar.com/jp/students/kei" target="_blank" rel="noopener noreferrer">シャーレカレンダー</a>
+          <span aria-hidden="true">/</span>
+          <a href="https://bluearchive.hatenablog.com/entry/2026/02/10/061734" target="_blank" rel="noopener noreferrer">ブルーアーカイブのブログ</a>
+        </p>
+        <p class="footer-copy">© 2026 天童凯伊 / KEI ARCHIVE <span aria-hidden="true">·</span> built by Kei <span aria-hidden="true">·</span> last updated 2026.12.17</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">这个页面的小互动（语录切换、MomoTalk 对话）需要 JavaScript。……不打开也无所谓，正文都在。</p>
+  </noscript>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
